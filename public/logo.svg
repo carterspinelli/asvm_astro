@@ -1,0 +1,49 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- A -->
+  <path d="M15 45L5 20H10L17 40L24 20H29L19 45H15Z" fill="url(#gradient1)"/>
+  
+  <!-- S -->
+  <path d="M42 25C42 22 44 20 47 20H55C58 20 60 22 60 25V27C60 30 58 32 55 32H47C44 32 42 34 42 37V40C42 43 44 45 47 45H55C58 45 60 43 60 40V38H55V40H47V37C47 34 49 32 52 32H60C63 32 65 30 65 27V25C65 22 63 20 60 20H52C49 20 47 22 47 25V27H52V25H60V27H52V25H47V27H42V25Z" fill="url(#gradient2)"/>
+  
+  <!-- V -->
+  <path d="M75 20H80L87 40L94 20H99L89 45H85L75 20Z" fill="url(#gradient3)"/>
+  
+  <!-- M -->
+  <path d="M110 20H115V35L122 20H127L134 35V20H139V45H134L127 30L120 45H115L108 30V45H110V20Z" fill="url(#gradient4)"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="165" cy="30" r="8" fill="url(#gradient5)" opacity="0.7"/>
+  <rect x="175" y="25" width="6" height="10" rx="3" fill="url(#gradient6)" opacity="0.6"/>
+  <path d="M185 35L190 25L195 35H185Z" fill="url(#gradient7)" opacity="0.5"/>
+  
+  <defs>
+    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6"/>
+      <stop offset="100%" style="stop-color:#1E40AF"/>
+    </linearGradient>
+    <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#06B6D4"/>
+      <stop offset="100%" style="stop-color:#0891B2"/>
+    </linearGradient>
+    <linearGradient id="gradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10B981"/>
+      <stop offset="100%" style="stop-color:#059669"/>
+    </linearGradient>
+    <linearGradient id="gradient4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6"/>
+      <stop offset="100%" style="stop-color:#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="gradient5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B"/>
+      <stop offset="100%" style="stop-color:#D97706"/>
+    </linearGradient>
+    <linearGradient id="gradient6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#EF4444"/>
+      <stop offset="100%" style="stop-color:#DC2626"/>
+    </linearGradient>
+    <linearGradient id="gradient7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#EC4899"/>
+      <stop offset="100%" style="stop-color:#DB2777"/>
+    </linearGradient>
+  </defs>
+</svg>

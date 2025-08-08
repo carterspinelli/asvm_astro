@@ -1,0 +1,51 @@
+
+> asvm-productions-website@1.0.0 dev
+> astro dev --host 0.0.0.0 --port 4321
+
+18:43:46 [types] Generated 1ms
+
+Auto-generating collections for folders in "src/content/" that are not defined as collections.
+This is deprecated, so you should define these collections yourself in "src/content.config.ts".
+The following collections have been auto-generated: components
+
+18:43:46 [content] Syncing content
+18:43:46 [WARN] [glob-loader] No files found matching "**/*.md,!**/_*/**/*.md,!**/_*.md" in directory "src/content/components"
+18:43:46 [content] Synced content
+
+ astro  v5.10.1 ready in 553 ms
+
+┃ Local    http://localhost:4321/
+┃ Network  http://172.31.105.130:4321/
+
+18:43:46 watching for file changes...
+18:43:48 [ERROR] Could not import `../lib/content`.
+  Hint:
+    This is often caused by a typo in the import path. Please make sure the file exists.
+  Error reference:
+    https://docs.astro.build/en/reference/errors/failed-to-load-module-ssr/
+  Stack trace:
+    at loadAndTransform (file:///home/runner/workspace/node_modules/astro/node_modules/vite/dist/node/chunks/dep-DBxKXgDP.js:35725:17)
+
+Auto-generating collections for folders in "src/content/" that are not defined as collections.
+This is deprecated, so you should define these collections yourself in "src/content.config.ts".
+The following collections have been auto-generated: components
+
+
+Auto-generating collections for folders in "src/content/" that are not defined as collections.
+This is deprecated, so you should define these collections yourself in "src/content.config.ts".
+The following collections have been auto-generated: components
+
+
+Auto-generating collections for folders in "src/content/" that are not defined as collections.
+This is deprecated, so you should define these collections yourself in "src/content.config.ts".
+The following collections have been auto-generated: components
+
+
+Auto-generating collections for folders in "src/content/" that are not defined as collections.
+This is deprecated, so you should define these collections yourself in "src/content.config.ts".
+The following collections have been auto-generated: components
+
+
+Auto-generating collections for folders in "src/content/" that are not defined as collections.
+This is deprecated, so you should define these collections yourself in "src/content.config.ts".
+The following collections have been auto-generated: components

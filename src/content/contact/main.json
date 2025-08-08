@@ -1,0 +1,61 @@
+{
+  "sectionTitle": "Ready to Transform Your Technical Documentation?",
+  "sectionSubtitle": "Let's discuss how our technical writing expertise can accelerate your business objectives. We provide free consultations to understand your specific needs and recommend the best documentation strategy.",
+  "contactMethods": [
+    {
+      "type": "email",
+      "label": "Email",
+      "value": "hello@asvmproductions.com",
+      "url": "mailto:hello@asvmproductions.com"
+    },
+    {
+      "type": "phone", 
+      "label": "Phone",
+      "value": "+1 (555) 123-4567",
+      "url": "tel:+15551234567"
+    },
+    {
+      "type": "address",
+      "label": "Office",
+      "value": "123 Business Plaza, Suite 456\nNew York, NY 10001"
+    }
+  ],
+  "formFields": [
+    {
+      "name": "name",
+      "label": "Full Name",
+      "type": "text",
+      "required": true,
+      "placeholder": "Enter your full name"
+    },
+    {
+      "name": "email",
+      "label": "Email Address", 
+      "type": "email",
+      "required": true,
+      "placeholder": "Enter your email address"
+    },
+    {
+      "name": "company",
+      "label": "Company",
+      "type": "text",
+      "required": false,
+      "placeholder": "Enter your company name"
+    },
+    {
+      "name": "subject",
+      "label": "Subject",
+      "type": "text", 
+      "required": true,
+      "placeholder": "What can we help you with?"
+    },
+    {
+      "name": "message",
+      "label": "Message",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "Tell us about your project and documentation needs"
+    }
+  ],
+  "submitButtonText": "Send Message"
+}

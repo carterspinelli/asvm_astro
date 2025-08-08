@@ -1,0 +1,183 @@
+---
+import { getEntry } from 'astro:content';
+
+// Get hero content using Astro's content collections (proper Astro way)
+const heroData = await getEntry('hero', 'main');
+const heroContent = heroData?.data || {};
+
+const companyName = heroContent.companyName || "ASVM Productions";
+const label = heroContent.label || "Technical Writing Excellence";
+const mainHeadline = heroContent.mainHeadline || "Documentation that's";
+const animatedWords = heroContent.animatedWords || ["professional", "clear", "compliant", "actionable", "comprehensive"];
+const description = heroContent.description || "Accelerate product development and operational efficiency through strategic documentation.";
+const ctaButtonText = heroContent.ctaButtonText || "Get Started Today";
+const ctaButtonLink = heroContent.ctaButtonLink || "#contact";
+const trustStatement = heroContent.trustStatement || "Trusted by industry leaders";
+---
+
+<div class="w-full relative z-10">
+  <div class="container mx-auto">
+    <div class="flex gap-8 py-20 lg:py-40 items-center justify-center flex-col">
+      <div class="flex flex-col items-center gap-4">
+        <div class="text-center">
+          <h2 class="text-2xl font-bold text-slate-900 dark:text-white">{companyName}</h2>
+          <p class="text-blue-600 text-sm font-medium">{label}</p>
+        </div>
+      </div>
+      
+      <div class="flex gap-4 flex-col">
+        <h1 class="text-5xl md:text-7xl max-w-4xl tracking-tighter text-center font-regular">
+          <span class="text-slate-900 dark:text-white">{mainHeadline}</span>
+          <span class="relative flex w-full justify-center overflow-hidden text-center md:pb-4 md:pt-1">
+            &nbsp;
+            <div id="animated-words" class="absolute font-semibold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-cyan-500 transition-all duration-500 ease-in-out">
+              {animatedWords[0]}
+            </div>
+          </span>
+        </h1>
+
+        <p class="text-lg md:text-xl leading-relaxed tracking-tight text-slate-700 dark:text-gray-300 max-w-3xl text-center">
+          {description}
+        </p>
+      </div>
+      
+      <div class="flex flex-col sm:flex-row gap-3">
+        <a href={ctaButtonLink}>
+          <button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-blue-600 text-white hover:bg-blue-700 h-9 px-4 py-2 gap-4 text-lg py-3 px-6">
+            {ctaButtonText}
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </button>
+        </a>
+        <a href="#services">
+          <button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white h-9 px-4 py-2 gap-4 text-lg py-3 px-6">
+            View Our Services
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 3h6l2 13h7l2-8H9"></path>
+            </svg>
+          </button>
+        </a>
+      </div>
+
+      <!-- Trusted by leading companies -->
+      <div class="w-full pt-8 border-t border-gray-300/30 dark:border-gray-700/30">
+        <div class="flex flex-col items-center justify-center space-y-8">
+          <!-- Trust statement above carousel -->
+          <p class="text-center text-sm text-slate-600 dark:text-gray-400 px-4">{trustStatement}</p>
+          
+          <!-- Logo carousel container -->
+          <div class="w-full overflow-hidden">
+            <div class="flex items-center justify-center">
+              <div class="flex animate-infinite-scroll gap-[80px] md:gap-[120px]">
+                <!-- Duplicate set for seamless scrolling -->
+                <div class="flex items-center justify-center h-16 min-w-[140px] md:min-w-[180px]">
+                  <img src="/bny-mellon-logo.png" alt="Bank of New York Mellon" class="h-10 md:h-12 w-auto dark:invert opacity-70" />
+                </div>
+                <div class="flex items-center justify-center h-16 min-w-[140px] md:min-w-[180px]">
+                  <img src="/google-logo-black-transparent.png" alt="Google" class="h-6 md:h-8 w-auto dark:invert opacity-70" />
+                </div>
+                <div class="flex items-center justify-center h-16 min-w-[140px] md:min-w-[180px]">
+                  <img src="/apple-logo.png" alt="Apple" class="h-6 md:h-8 w-auto dark:invert opacity-70" />
+                </div>
+                <div class="flex items-center justify-center h-16 min-w-[140px] md:min-w-[180px]">
+                  <img src="/ibm-logo.png" alt="IBM" class="h-6 md:h-8 w-auto dark:invert opacity-70" />
+                </div>
+                <div class="flex items-center justify-center h-16 min-w-[140px] md:min-w-[180px]">
+                  <img src="/msg-logo.png" alt="Madison Square Garden" class="h-10 md:h-12 w-auto dark:invert opacity-70" />
+                </div>
+                <div class="flex items-center justify-center h-16 min-w-[140px] md:min-w-[180px]">
+                  <img src="/bank-of-america-logo.png" alt="Bank of America" class="h-12 md:h-14 w-auto dark:invert opacity-70" />
+                </div>
+                <!-- Duplicate logos for seamless infinite scroll -->
+                <div class="flex items-center justify-center h-16 min-w-[140px] md:min-w-[180px]">
+                  <img src="/bny-mellon-logo.png" alt="Bank of New York Mellon" class="h-10 md:h-12 w-auto dark:invert opacity-70" />
+                </div>
+                <div class="flex items-center justify-center h-16 min-w-[140px] md:min-w-[180px]">
+                  <img src="/google-logo-black-transparent.png" alt="Google" class="h-6 md:h-8 w-auto dark:invert opacity-70" />
+                </div>
+                <div class="flex items-center justify-center h-16 min-w-[140px] md:min-w-[180px]">
+                  <img src="/apple-logo.png" alt="Apple" class="h-6 md:h-8 w-auto dark:invert opacity-70" />
+                </div>
+                <div class="flex items-center justify-center h-16 min-w-[140px] md:min-w-[180px]">
+                  <img src="/ibm-logo.png" alt="IBM" class="h-6 md:h-8 w-auto dark:invert opacity-70" />
+                </div>
+                <div class="flex items-center justify-center h-16 min-w-[140px] md:min-w-[180px]">
+                  <img src="/msg-logo.png" alt="Madison Square Garden" class="h-10 md:h-12 w-auto dark:invert opacity-70" />
+                </div>
+                <div class="flex items-center justify-center h-16 min-w-[140px] md:min-w-[180px]">
+                  <img src="/bank-of-america-logo.png" alt="Bank of America" class="h-12 md:h-14 w-auto dark:invert opacity-70" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Word cycling animation states */
+  .word-fade-in {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+  
+  .word-fade-out {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  @keyframes infinite-scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-100%); }
+  }
+
+  .animate-infinite-scroll {
+    animation: infinite-scroll 50s linear infinite;
+  }
+</style>
+
+<script define:vars={{ words: animatedWords }}>
+  // Client-side smooth animation for cycling words
+  function initWordCycling() {
+    const animatedWordsElement = document.querySelector('#animated-words');
+    let currentIndex = 0;
+    
+    if (!animatedWordsElement || !words || words.length === 0) return;
+
+    function cycleToNextWord() {
+      // Fade out current word
+      animatedWordsElement.classList.remove('word-fade-in');
+      animatedWordsElement.classList.add('word-fade-out');
+      
+      // After fade out transition, change text and fade in
+      setTimeout(() => {
+        currentIndex = (currentIndex + 1) % words.length;
+        animatedWordsElement.textContent = words[currentIndex];
+        
+        animatedWordsElement.classList.remove('word-fade-out');
+        animatedWordsElement.classList.add('word-fade-in');
+      }, 250); // Half of the transition duration
+    }
+
+    // Set initial state
+    animatedWordsElement.textContent = words[currentIndex];
+    animatedWordsElement.classList.add('word-fade-in');
+    
+    // Start cycling after initial display
+    setTimeout(() => {
+      cycleToNextWord();
+      setInterval(cycleToNextWord, 3000); // Change every 3 seconds
+    }, 2000); // Initial delay before first change
+  }
+
+  // Initialize when DOM is ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initWordCycling);
+  } else {
+    initWordCycling();
+  }
+</script>

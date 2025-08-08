@@ -1,0 +1,39 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../content/components/Header.astro';
+import { HeroWithAurora } from '../content/components/HeroWithAurora';
+import AnimatedHero from '../content/components/AnimatedHero.astro';
+import Services from '../content/components/Services.astro';
+import About from '../content/components/About.astro';
+import Contact from '../content/components/Contact.astro';
+import Footer from '../content/components/Footer.astro';
+import '../styles/global.css';
+---
+
+<Layout 
+  title="ASVM Productions - Professional Technical Writing Services for Enterprise"
+  description="Accelerate product development and operational efficiency through strategic documentation. Our enterprise-grade solutions include API specifications, infrastructure blueprints, regulatory compliance frameworks, and governance standards that scale with your organization."
+>
+  <Header />
+  <main>
+    <HeroWithAurora client:load>
+      <AnimatedHero />
+    </HeroWithAurora>
+    <Services />
+    <About />
+    <Contact />
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  /* Smooth scrolling for anchor links */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* Add padding-top to sections to account for fixed header */
+  section[id] {
+    scroll-margin-top: 80px;
+  }
+</style>

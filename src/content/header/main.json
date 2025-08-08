@@ -1,0 +1,24 @@
+{
+  "logo": {
+    "src": "/asvm-logo.png",
+    "alt": "ASVM Productions"
+  },
+  "navigation": [
+    {
+      "text": "Home",
+      "url": "#home"
+    },
+    {
+      "text": "Services", 
+      "url": "#services"
+    },
+    {
+      "text": "About",
+      "url": "#about"
+    }
+  ],
+  "ctaButton": {
+    "text": "Contact Us",
+    "url": "#contact"
+  }
+}

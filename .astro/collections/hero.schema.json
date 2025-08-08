@@ -1,0 +1,52 @@
+{
+  "$ref": "#/definitions/hero",
+  "definitions": {
+    "hero": {
+      "type": "object",
+      "properties": {
+        "companyName": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "mainHeadline": {
+          "type": "string"
+        },
+        "animatedWords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "description": {
+          "type": "string"
+        },
+        "ctaButtonText": {
+          "type": "string"
+        },
+        "ctaButtonLink": {
+          "type": "string"
+        },
+        "trustStatement": {
+          "type": "string"
+        },
+        "$schema": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "companyName",
+        "label",
+        "mainHeadline",
+        "animatedWords",
+        "description",
+        "ctaButtonText",
+        "ctaButtonLink",
+        "trustStatement"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

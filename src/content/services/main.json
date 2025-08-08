@@ -1,0 +1,72 @@
+{
+  "sectionTitle": "Our Services",
+  "sectionSubtitle": "Comprehensive technical writing solutions designed to accelerate your business objectives",
+  "services": [
+    {
+      "title": "API Documentation",
+      "description": "Comprehensive API documentation that enables developers to integrate quickly and efficiently",
+      "features": [
+        "Interactive API references",
+        "Code samples and SDKs",
+        "Authentication guides",
+        "Rate limiting documentation",
+        "Error handling guides"
+      ]
+    },
+    {
+      "title": "Infrastructure Documentation",
+      "description": "Clear documentation for complex infrastructure setups and deployment procedures",
+      "features": [
+        "Architecture diagrams",
+        "Deployment guides", 
+        "Configuration management",
+        "Monitoring and alerting",
+        "Disaster recovery procedures"
+      ]
+    },
+    {
+      "title": "Business Process Implementation",
+      "description": "Streamlined documentation for business processes and workflow automation",
+      "features": [
+        "Process mapping",
+        "Workflow documentation",
+        "Standard operating procedures",
+        "Training materials",
+        "Change management guides"
+      ]
+    },
+    {
+      "title": "Compliance Frameworks",
+      "description": "Documentation that meets regulatory requirements and industry standards",
+      "features": [
+        "GDPR compliance guides",
+        "SOC 2 documentation",
+        "ISO 27001 procedures",
+        "HIPAA compliance",
+        "Industry-specific regulations"
+      ]
+    },
+    {
+      "title": "Governance Standards",
+      "description": "Clear governance documentation that ensures consistent decision-making processes",
+      "features": [
+        "Data governance policies",
+        "Security policies",
+        "Risk management procedures",
+        "Audit documentation",
+        "Stakeholder communication"
+      ]
+    },
+    {
+      "title": "Custom Solutions",
+      "description": "Tailored documentation solutions for your specific technical and business needs",
+      "features": [
+        "Custom document templates",
+        "Industry-specific formats",
+        "Integration with existing tools",
+        "Collaborative workflows",
+        "Ongoing maintenance support"
+      ]
+    }
+  ]
+}

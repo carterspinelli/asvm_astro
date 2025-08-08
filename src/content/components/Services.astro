@@ -1,0 +1,104 @@
+---
+import { getEntry } from 'astro:content';
+
+// Get services content from content collection
+const servicesData = await getEntry('services', 'main');
+const services = servicesData?.data || {};
+---
+
+<section id="services" class="py-20 bg-white">
+  <div class="container mx-auto px-6">
+    <!-- Section Header -->
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+        {services.sectionTitle || "Our Services"}
+      </h2>
+      <p class="text-xl text-gray-600 leading-relaxed">
+        {services.sectionSubtitle || "Comprehensive technical writing solutions designed to accelerate your business objectives"}
+      </p>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+      {services.services?.map((service, index) => {
+        const colors = [
+          { bg: "from-blue-50 to-indigo-50", border: "border-blue-100", icon: "bg-blue-600" },
+          { bg: "from-green-50 to-emerald-50", border: "border-green-100", icon: "bg-green-600" },
+          { bg: "from-purple-50 to-violet-50", border: "border-purple-100", icon: "bg-purple-600" },
+          { bg: "from-orange-50 to-amber-50", border: "border-orange-100", icon: "bg-orange-600" },
+          { bg: "from-red-50 to-pink-50", border: "border-red-100", icon: "bg-red-600" },
+          { bg: "from-cyan-50 to-teal-50", border: "border-cyan-100", icon: "bg-cyan-600" }
+        ];
+        const color = colors[index % colors.length];
+        
+        return (
+          <div class={`bg-gradient-to-br ${color.bg} p-8 rounded-xl border ${color.border} hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2`}>
+            <div class={`w-16 h-16 ${color.icon} rounded-lg flex items-center justify-center mb-6`}>
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-4">{service.title}</h3>
+            <p class="text-gray-600 mb-6">
+              {service.description}
+            </p>
+            <ul class="text-sm text-gray-600 space-y-2">
+              {service.features?.map(feature => (
+                <li class="flex items-center">
+                  <svg class="w-4 h-4 text-green-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                  </svg>
+                  {feature}
+                </li>
+              ))}
+            </ul>
+          </div>
+        );
+      })}
+    </div>
+
+    <!-- Process Section -->
+    <div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl p-8 md:p-12">
+      <div class="text-center mb-12">
+        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Our Proven Process</h3>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          We follow a systematic approach to ensure your technical documentation meets the highest standards of clarity and usability.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl font-bold text-white">1</span>
+          </div>
+          <h4 class="font-semibold text-gray-900 mb-2">Discovery</h4>
+          <p class="text-sm text-gray-600">Understanding your technical ecosystem and documentation needs</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl font-bold text-white">2</span>
+          </div>
+          <h4 class="font-semibold text-gray-900 mb-2">Planning</h4>
+          <p class="text-sm text-gray-600">Developing a comprehensive documentation strategy and timeline</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl font-bold text-white">3</span>
+          </div>
+          <h4 class="font-semibold text-gray-900 mb-2">Creation</h4>
+          <p class="text-sm text-gray-600">Writing, designing, and structuring your technical documentation</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl font-bold text-white">4</span>
+          </div>
+          <h4 class="font-semibold text-gray-900 mb-2">Delivery</h4>
+          <p class="text-sm text-gray-600">Testing, refining, and delivering polished documentation</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

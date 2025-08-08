@@ -1,0 +1,29 @@
+{
+  "sectionTitle": "Expertise That Drives Business Success",
+  "mainContent": [
+    "At ASVM Productions, we understand that great technical documentation is more than just words on a page—it's a strategic business asset that can accelerate development cycles, reduce support costs, and enhance user adoption.",
+    "With over a decade of experience working with Fortune 500 companies and innovative startups, we've mastered the art of transforming complex technical concepts into clear, actionable documentation that serves both technical and business stakeholders."
+  ],
+  "stats": [
+    {
+      "number": "10+",
+      "label": "Years Experience",
+      "description": "Delivering technical writing solutions"
+    },
+    {
+      "number": "500+",
+      "label": "Projects Completed",
+      "description": "Across various industries and technologies"
+    },
+    {
+      "number": "50+",
+      "label": "Enterprise Clients",
+      "description": "Including Fortune 500 companies"
+    },
+    {
+      "number": "99%",
+      "label": "Client Satisfaction",
+      "description": "Consistent delivery of high-quality results"
+    }
+  ]
+}
